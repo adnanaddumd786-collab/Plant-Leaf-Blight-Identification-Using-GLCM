@@ -1,0 +1,6 @@
+{
+  "name": "Plant Leaf Blight Identification",
+  "description": "Plant Leaf Blight Identification Using GLCM Texture and Color Features — Computer Vision & Machine Learning Screening Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
